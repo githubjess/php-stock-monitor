@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta data-i18n-content="hero.description" name="description" content="A privacy-first authenticator app for iPhone and iPad. Generate TOTP codes offline, keep your accounts secure and organised." />
+    <meta data-i18n-content="hero.description" name="description" content="A private, offline authenticator and encrypted information vault for iPhone, iPad and Android." />
     <meta name="color-scheme" content="light" />
     <title>JM Authenticator — Your security. In your hands.</title>
     <link rel="icon" type="image/x-icon" href="/favicon.ico?v=2" />
@@ -32,6 +32,8 @@
             <option value="de" lang="de">🇩🇪 Deutsch</option>
             <option value="es" lang="es">🇪🇸 Español</option>
             <option value="fr" lang="fr">🇫🇷 Français</option>
+            <option value="pt" lang="pt">🇵🇹 Português</option>
+            <option value="ru" lang="ru">🇷🇺 Русский</option>
             <option value="vi" lang="vi">🇻🇳 Tiếng Việt</option>
             <option value="zh-Hans" lang="zh-Hans">🇨🇳 简体中文</option>
             <option value="zh-Hant" lang="zh-Hant">🇹🇼 繁體中文</option>
@@ -44,15 +46,10 @@
       <section class="jm-hero" aria-labelledby="hero-title">
         <div class="jm-hero-inner jm-container">
           <div class="jm-hero-copy">
-            <p class="jm-eyebrow" data-i18n-text="hero.platform"><span aria-hidden="true"></span> For iPhone and iPad</p>
+            <p class="jm-eyebrow" data-i18n-text="hero.platform"><span aria-hidden="true"></span> For iPhone, iPad and Android</p>
             <h1 id="hero-title" data-i18n="common.product">JM Authenticator</h1>
             <p class="jm-tagline" data-i18n-text="hero.taglineStart">Your security.<br /><span data-i18n="hero.taglineAccent">In your hands.</span></p>
-            <p class="jm-description" data-i18n="hero.description">A privacy-first authenticator app for iPhone and iPad. Generate TOTP codes offline, keep your accounts secure and organised.</p>
-            <div class="jm-availability" data-i18n-aria-label="a11y.availability" role="note" aria-label="Coming Soon on the App Store. The app is not yet available to download.">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4M11 19h2"/></svg>
-              <div><span data-i18n="availability.soon">Coming Soon</span><strong data-i18n="availability.store">on the App Store</strong></div>
-              <span class="jm-soon-dot" aria-hidden="true"></span>
-            </div>
+            <p class="jm-description" data-i18n="hero.description">A private, offline authenticator and encrypted information vault for iPhone, iPad and Android.</p>
           </div>
 
           <figure class="jm-preview" data-i18n-aria-label="a11y.preview" aria-label="JM Authenticator on iPhone, with anonymized demo account labels.">
@@ -78,39 +75,63 @@
         <div class="jm-feature-grid">
           <article class="jm-feature">
             <div class="jm-feature-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 3 10 4v8c0 7-10 14-10 14S6 22 6 15V7z"/><path d="m11 15 3.5 3.5L21 12"/></svg></div>
-            <h3 data-i18n="features.offline.title">Offline TOTP</h3>
-            <p data-i18n="features.offline.description">Generate secure codes without an internet connection.</p>
+            <h3 data-i18n="features.offline.title">Five offline code methods</h3>
+            <p data-i18n="features.offline.description">Use TOTP, HOTP, Steam Guard, Yandex OTP and mOTP. Add accounts by camera, image, file or manual setup key.</p>
           </article>
           <article class="jm-feature">
             <div class="jm-feature-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="14" width="20" height="14" rx="3"/><path d="M10 14V9a6 6 0 0 1 12 0v5M16 20v3"/></svg></div>
-            <h3 data-i18n="features.backup.title">Encrypted Backup</h3>
-            <p data-i18n="features.backup.description">Keep your accounts safe with encrypted backup and restore.</p>
+            <h3 data-i18n="features.backup.title">Encrypted recovery</h3>
+            <p data-i18n="features.backup.description">Create account, Notebook or complete-vault backups; discover and review backup history; restore selected records across iOS and Android.</p>
           </article>
           <article class="jm-feature">
             <div class="jm-feature-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h22m-6-6 6 6-6 6M27 22H5m6-6-6 6 6 6"/></svg></div>
-            <h3 data-i18n="features.transfer.title">Easy Transfer</h3>
-            <p data-i18n="features.transfer.description">Import from supported authenticator apps, including Google Authenticator, 2FAS and Ente Auth. Export using Google-compatible QR codes or encrypted JM backups.</p>
+            <h3 data-i18n="features.transfer.title">Import and transfer</h3>
+            <p data-i18n="features.transfer.description">Automatic and dedicated imports support Google Authenticator, 2FAS, Ente, Aegis, Bitwarden, Keya, OTP Auth, Proton Authenticator and Stratum formats. Export accounts by QR or encrypted file.</p>
           </article>
           <article class="jm-feature">
             <div class="jm-feature-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="9" height="9" rx="2.5"/><rect x="19" y="4" width="9" height="9" rx="2.5"/><rect x="4" y="19" width="9" height="9" rx="2.5"/><path d="M23.5 19v9M19 23.5h9"/></svg></div>
-            <h3 data-i18n="features.icons.title">Custom Icons</h3>
-            <p data-i18n="features.icons.description">Choose from the icon library or use your own images.</p>
+            <h3 data-i18n="features.icons.title">Organize it your way</h3>
+            <p data-i18n="features.icons.description">Use Standard or Grouped organization, Grid or List layouts, categories, tags, favorites, search, sorting and drag-and-drop. Icon Studio includes a large library and personal images.</p>
           </article>
           <article class="jm-feature">
             <div class="jm-feature-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4H7a3 3 0 0 0-3 3v4M21 4h4a3 3 0 0 1 3 3v4M28 21v4a3 3 0 0 1-3 3h-4M11 28H7a3 3 0 0 1-3-3v-4M11 11v3M21 11v3M16 14v4h-2M11 21c3 3 7 3 10 0"/></svg></div>
-            <h3 data-i18n="features.lock.title">App Lock &amp; Privacy</h3>
-            <p data-i18n="features.lock.description">Protect access with Face ID or Touch ID, optional app locking, and privacy controls.</p>
+            <h3 data-i18n="features.lock.title">JM Secure Notebook</h3>
+            <p data-i18n="features.lock.description">Keep Personal Cards and account-linked Secure Cards with credential sections, custom fields, formatted descriptions, payment cards, PINs and banking information.</p>
           </article>
           <article class="jm-feature">
             <div class="jm-feature-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 3 4 8 9 1.3-6.5 6.3L24 28l-8-4.4L8 28l1.5-9.4L3 12.3l9-1.3z"/></svg></div>
-            <h3 data-i18n="features.favorites.title">Favorites &amp; Organization</h3>
-            <p data-i18n="features.favorites.description">Find your accounts quickly with favorites, search, and flexible list and gallery views.</p>
+            <h3 data-i18n="features.favorites.title">Lens, eSIM and Wi-Fi</h3>
+            <p data-i18n="features.favorites.description">Recognize payment-card details locally with JM Secure Lens. Preserve eSIM activation and Wi-Fi access credentials as encrypted, organized records with offline QR retrieval.</p>
           </article>
           <article class="jm-feature">
             <div class="jm-feature-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="12"/><ellipse cx="16" cy="16" rx="5" ry="12"/><path d="M4 16h24M7 8.5a20 20 0 0 0 18 0M7 23.5a20 20 0 0 1 18 0"/></svg></div>
-            <h3 data-i18n="features.languages.title">Multiple Languages</h3>
-            <p data-i18n="features.languages.description">Use JM Authenticator in English, German, Spanish, French, Vietnamese, Simplified Chinese, or Traditional Chinese.</p>
+            <h3 data-i18n="features.languages.title">Private by design</h3>
+            <p data-i18n="features.languages.description">Local secure storage, app lock, device authentication, screen privacy and protected clipboard handling—with no JM account, analytics, ads or tracking. Available in nine languages.</p>
           </article>
+        </div>
+      </section>
+
+      <section class="jm-marketplaces" aria-labelledby="marketplaces-title">
+        <div class="jm-container">
+          <div class="jm-section-heading">
+            <p class="jm-eyebrow" data-i18n="marketplaces.eyebrow">Availability</p>
+            <h2 id="marketplaces-title" data-i18n="marketplaces.heading">One app, prepared for two platforms.</h2>
+            <p class="jm-section-copy" data-i18n="marketplaces.intro">Store releases are prepared independently. There are no active download links until each marketplace release is public.</p>
+          </div>
+          <div class="jm-marketplace-grid">
+            <article class="jm-marketplace-card">
+              <p class="jm-marketplace-platform">Apple</p>
+              <h3 data-i18n="marketplaces.apple.title">App Store · iPhone and iPad</h3>
+              <p data-i18n="marketplaces.apple.description">The iOS/iPadOS release archive is technically prepared. Captain validation, App Store Connect upload and Apple review remain unconfirmed. AutoFill and Website Discovery are Apple-platform specific.</p>
+              <span class="jm-store-status" data-i18n="marketplaces.apple.status">Archive prepared · Not yet on the App Store</span>
+            </article>
+            <article class="jm-marketplace-card">
+              <p class="jm-marketplace-platform">Huawei</p>
+              <h3 data-i18n="marketplaces.huawei.title">AppGallery · Android</h3>
+              <p data-i18n="marketplaces.huawei.description">A one-time paid Android release is being prepared for compatible Android-based Huawei devices. No subscription, free trial or in-app purchases.</p>
+              <span class="jm-store-status" data-i18n="marketplaces.huawei.status">Identity and marketplace approval pending</span>
+            </article>
+          </div>
         </div>
       </section>
     </main>

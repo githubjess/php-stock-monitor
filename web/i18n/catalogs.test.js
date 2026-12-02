@@ -4,11 +4,11 @@ import { readFileSync } from "node:fs";
 import { resolveLegalPage } from "./legal-pages.js";
 
 const read = (file) => readFileSync(new URL(file, import.meta.url), "utf8");
-const codes = ["en", "de", "es", "fr", "vi", "zh-Hans", "zh-Hant"];
+const codes = ["en", "de", "es", "fr", "pt", "ru", "vi", "zh-Hans", "zh-Hant"];
 const english = JSON.parse(read("../locales/en.json"));
 const html = read("../index.html");
 
-test("all seven catalogs cover every homepage translation key", () => {
+test("all nine catalogs cover every homepage translation key", () => {
   const used = new Set([...html.matchAll(/data-i18n(?:-text|-aria-label|-alt|-content)?="([^"]+)"/g)].map((match) => match[1]));
   used.add("page.title");
   assert.deepEqual([...used].sort(), Object.keys(english).sort());
@@ -36,7 +36,7 @@ test("legal pages resolve to their reviewed routes", () => {
   assert.equal(resolveLegalPage("unknown", "en"), null);
 });
 
-test("all seven legal versions cover the German template without placeholders", () => {
+test("all nine legal versions cover the German template without placeholders", () => {
   const legalHtml = read("../impressum/index.html");
   const german = JSON.parse(read("../locales/impressum/de.json"));
   const used = new Set([...legalHtml.matchAll(/data-i18n(?:-text|-aria-label|-alt|-content)?="(legal\.[^"]+)"/g)].map((match) => match[1]));

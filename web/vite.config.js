@@ -17,6 +17,9 @@ export default defineConfig({
   base: "/",
   appType: "mpa",
   build: {
+    // Releases are merged into the existing package. Never discard unpublished
+    // or server-managed files that are already staged in dist.
+    emptyOutDir: false,
     rollupOptions: {
       input: {
         home: fileURLToPath(new URL("./index.html", import.meta.url)),

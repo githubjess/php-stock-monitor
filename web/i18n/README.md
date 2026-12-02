@@ -1,6 +1,6 @@
 # Website languages
 
-The homepage uses flat, stable translation keys in seven UTF-8 JSON catalogs
+The homepage uses flat, stable translation keys in nine UTF-8 JSON catalogs
 under `web/locales/`. Keep every catalog's keys synchronized with `en.json`.
 Brand names and the native language names in the selector remain unchanged.
 The existing English HTML is the fallback when JavaScript is unavailable.
@@ -20,11 +20,11 @@ selection still works for the current page. Share Monitor preferences are separa
 `legal-pages.js` lists reviewed routes only. A locale falls back to a reviewed
 document's authoritative language when necessary. The Privacy Policy keeps its
 existing English URL. The Impressum's reviewed routes are `/impressum/?lang=<code>`
-for all seven languages.
+for all nine languages.
 
 `impressum.js` combines shared navigation messages with the separate, manually
 authored catalogs in `locales/impressum/`. No runtime translation service is
-used. The operator approved all seven versions; they are not claimed to be
+used. The nine versions are manually authored; they are not claimed to be
 certified translations. The German version is authoritative and directly available at `/impressum/?lang=de`, even when
 another website language is saved. An explicit legal-page query controls that
 visit without overwriting the saved preference; using the selector saves it and

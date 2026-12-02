@@ -1,12 +1,12 @@
 # Website contact form
 
 Local page: `/contact/`. The Impressum links to it.
-The page reuses the site's Light design and seven-language selector. No Dark/Navy
+The page reuses the site's Light design and nine-language selector. No Dark/Navy
 website appearance currently exists; this page adds no theme switcher. Form
 controls inherit the site's CSS variables. No external services or dependencies
 are loaded by the form.
 
-The form has its own compact seven-language dropdown, initialized once from the
+The form has its own compact nine-language dropdown, initialized once from the
 current website language. Its choice stays independent for the current page:
 it changes labels, placeholders, validation and delivery messages only inside
 the form. It does not write localStorage, change the global selector or document

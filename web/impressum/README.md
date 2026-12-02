@@ -2,7 +2,7 @@
 
 `/impressum/` covers jegprofil.info, JM Authenticator and Share Monitor. The
 German HTML is the no-JavaScript fallback; the shared website selector enables
-seven language versions. `/impressum/?lang=de` always opens the authoritative
+nine language versions. `/impressum/?lang=de` always opens the authoritative
 German version independently of the saved website language.
 
 Section structure was checked against the official [§ 5 DDG](https://www.gesetze-im-internet.de/ddg/__5.html).
@@ -19,6 +19,6 @@ assigned, so no tax identification section is shown. If either is assigned
 later, § 5 DDG requires adding it. Never publish a personal Steuer-ID or
 Steuernummer.
 
-The Captain approved the seven language versions. Each states that the German
+Each of the nine language versions states that the German
 version is authoritative; none claims certified translation. The page is
 published without draft notices or robots restrictions.

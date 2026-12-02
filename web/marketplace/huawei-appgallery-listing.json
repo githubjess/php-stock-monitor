@@ -1,0 +1,117 @@
+{
+  "status": "draft-for-supreme-captain-review",
+  "publicationGuard": "Do not submit, publish or claim approval. Huawei identity verification and Merchant Service approval are pending. Confirm every console limit and field at entry time.",
+  "preparedOn": "2026-12-01",
+  "application": {
+    "name": "JM Authenticator",
+    "platform": "Android",
+    "deviceFamily": "Mobile phone",
+    "category": "Apps > Tools > Security",
+    "compatibilityClaim": "Compatible Android-based Huawei devices; HarmonyOS NEXT is not claimed.",
+    "privacyPolicyUrl": "https://jegprofil.info/jm-authenticator/privacy/",
+    "supportEmail": "support@jegprofil.info"
+  },
+  "commercial": {
+    "model": "one-time-paid-download",
+    "germanyPriceEur": "2.99",
+    "vietnamPrice": null,
+    "subscription": false,
+    "freeTrial": false,
+    "inAppPurchases": false,
+    "hmsPaymentIntegration": false
+  },
+  "localizations": {
+    "en": {
+      "name": "JM Authenticator",
+      "brief": "Private offline authenticator and encrypted vault.",
+      "full": "Keep verification codes and sensitive everyday information under your control. JM Authenticator generates TOTP, HOTP, Steam Guard, Yandex OTP and mOTP codes offline. Add accounts by camera, image, file or manual key, then organize them with Standard or Grouped views, Grid or List layouts, categories, tags, favorites, search, sorting and drag-and-drop. Icon Studio offers a large built-in library and personal-image customization.\n\nMove accounts through dedicated or automatic imports for compatible Google Authenticator, 2FAS, Ente, Aegis, Bitwarden, Keya, OTP Auth, Proton Authenticator and Stratum formats. Export compatible accounts by QR or encrypted JM file.\n\nJM Secure Notebook stores Personal Cards and account-linked Secure Cards with credential sections, custom fields, formatted descriptions, payment-card details, PINs and banking information. JM Secure Lens proposes card and banking details using offline on-device recognition. Secure eSIM and Wi-Fi records preserve compatible credentials and regenerate QR codes locally.\n\nCreate encrypted account, Notebook or complete-vault backups, review the Central Backup Library and selectively restore supported data across Android, iPhone and iPad. App Lock uses device authentication. Screen privacy and protected, time-limited clipboard handling help reduce accidental exposure. No JM account, analytics, ads, tracking or developer-operated cloud sync."
+    },
+    "de": {
+      "name": "JM Authenticator",
+      "brief": "Privater Offline-Authenticator und verschlüsselter Vault.",
+      "full": "Behalte Bestätigungscodes und vertrauliche Alltagsinformationen unter deiner Kontrolle. JM Authenticator erzeugt TOTP-, HOTP-, Steam-Guard-, Yandex-OTP- und mOTP-Codes offline. Füge Konten per Kamera, Bild, Datei oder manuellem Schlüssel hinzu und organisiere sie mit Standard- oder Gruppenansicht, Raster oder Liste, Kategorien, Tags, Favoriten, Suche, Sortierung und Drag-and-drop. Icon Studio bietet eine große integrierte Bibliothek und eigene Bilder.\n\nImportiere kompatible Formate von Google Authenticator, 2FAS, Ente, Aegis, Bitwarden, Keya, OTP Auth, Proton Authenticator und Stratum automatisch oder über eigene Arbeitsabläufe. Exportiere kompatible Konten per QR-Code oder verschlüsselter JM-Datei.\n\nJM Secure Notebook speichert persönliche und kontoverknüpfte sichere Karten mit Zugangsdaten, eigenen Feldern, formatierten Beschreibungen, Zahlungskarten, PINs und Bankdaten. JM Secure Lens erkennt Karten- und Bankdaten offline auf dem Gerät. Sichere eSIM- und WLAN-Datensätze bewahren kompatible Zugangsdaten auf und erzeugen QR-Codes lokal neu.\n\nErstelle verschlüsselte Backups von Konten, Notebook oder dem gesamten Vault, nutze die zentrale Backup-Bibliothek und stelle unterstützte Daten selektiv unter Android, iPhone und iPad wieder her. App Lock verwendet die Geräteauthentifizierung. Kein JM-Konto, keine Analysen, Werbung, Nachverfolgung oder Entwickler-Cloud."
+    },
+    "es": {
+      "name": "JM Authenticator",
+      "brief": "Autenticador privado sin conexión y bóveda cifrada.",
+      "full": "Mantén bajo tu control los códigos de verificación y la información sensible cotidiana. JM Authenticator genera sin conexión códigos TOTP, HOTP, Steam Guard, Yandex OTP y mOTP. Añade cuentas mediante cámara, imagen, archivo o clave manual y organízalas con vistas Estándar o Agrupada, Cuadrícula o Lista, categorías, etiquetas, favoritos, búsqueda, ordenación y arrastrar y soltar. Icon Studio ofrece una amplia biblioteca y personalización con imágenes propias.\n\nImporta formatos compatibles de Google Authenticator, 2FAS, Ente, Aegis, Bitwarden, Keya, OTP Auth, Proton Authenticator y Stratum mediante flujos específicos o Importación automática. Exporta cuentas compatibles por QR o archivo JM cifrado.\n\nJM Secure Notebook guarda Tarjetas Personales y Tarjetas Seguras vinculadas con credenciales, campos personalizados, descripciones formateadas, tarjetas de pago, PIN y datos bancarios. JM Secure Lens propone datos mediante reconocimiento local sin conexión. Los registros eSIM y Wi-Fi conservan credenciales compatibles y regeneran códigos QR localmente.\n\nCrea copias cifradas de cuentas, Notebook o de la bóveda completa, consulta la Biblioteca Central y restaura selectivamente datos compatibles entre Android, iPhone y iPad. App Lock usa la autenticación del dispositivo. Sin cuenta JM, analítica, anuncios, seguimiento ni nube del desarrollador."
+    },
+    "fr": {
+      "name": "JM Authenticator",
+      "brief": "Authentificateur privé hors ligne et coffre chiffré.",
+      "full": "Gardez vos codes de vérification et vos informations sensibles sous votre contrôle. JM Authenticator génère hors ligne des codes TOTP, HOTP, Steam Guard, Yandex OTP et mOTP. Ajoutez un compte par caméra, image, fichier ou clé manuelle, puis organisez-le en mode Standard ou Groupé, Grille ou Liste, avec catégories, tags, favoris, recherche, tri et glisser-déposer. Icon Studio propose une vaste bibliothèque et vos images personnelles.\n\nImportez les formats compatibles de Google Authenticator, 2FAS, Ente, Aegis, Bitwarden, Keya, OTP Auth, Proton Authenticator et Stratum avec des parcours dédiés ou l’import automatique. Exportez les comptes compatibles par QR ou fichier JM chiffré.\n\nJM Secure Notebook conserve des Cartes personnelles et sécurisées liées aux comptes avec identifiants, champs personnalisés, descriptions formatées, cartes de paiement, PIN et données bancaires. JM Secure Lens propose des données grâce à une reconnaissance locale hors ligne. Les dossiers eSIM et Wi-Fi préservent les accès compatibles et régénèrent les QR localement.\n\nCréez des sauvegardes chiffrées de comptes, du Notebook ou du coffre complet, consultez la Bibliothèque centrale et restaurez une sélection entre Android, iPhone et iPad. App Lock utilise l’authentification de l’appareil. Aucun compte JM, analyse, publicité, suivi ou cloud du développeur."
+    },
+    "pt": {
+      "name": "JM Authenticator",
+      "brief": "Autenticador privado offline e cofre encriptado.",
+      "full": "Mantenha códigos de verificação e informação sensível sob o seu controlo. O JM Authenticator gera offline códigos TOTP, HOTP, Steam Guard, Yandex OTP e mOTP. Adicione contas pela câmara, imagem, ficheiro ou chave manual e organize-as com vistas Padrão ou Agrupada, Grelha ou Lista, categorias, etiquetas, favoritos, pesquisa, ordenação e arrastar. O Icon Studio oferece uma ampla biblioteca e imagens pessoais.\n\nImporte formatos compatíveis de Google Authenticator, 2FAS, Ente, Aegis, Bitwarden, Keya, OTP Auth, Proton Authenticator e Stratum através de fluxos próprios ou Importação Automática. Exporte contas compatíveis por QR ou ficheiro JM encriptado.\n\nO JM Secure Notebook guarda Cartões Pessoais e Seguros ligados a contas com credenciais, campos personalizados, descrições formatadas, cartões de pagamento, PIN e dados bancários. O JM Secure Lens propõe dados através de reconhecimento local offline. Registos eSIM e Wi-Fi preservam credenciais compatíveis e regeneram QR localmente.\n\nCrie cópias encriptadas de contas, Notebook ou do cofre completo, consulte a Biblioteca Central e restaure seletivamente dados entre Android, iPhone e iPad. O App Lock usa a autenticação do dispositivo. Sem conta JM, análises, publicidade, rastreio ou nuvem do programador."
+    },
+    "ru": {
+      "name": "JM Authenticator",
+      "brief": "Приватный офлайн-аутентификатор и шифрованное хранилище.",
+      "full": "Храните коды подтверждения и конфиденциальную информацию под своим контролем. JM Authenticator автономно создает коды TOTP, HOTP, Steam Guard, Yandex OTP и mOTP. Добавляйте учетные записи камерой, изображением, файлом или вручную и организуйте их в стандартном или групповом режиме, сетке или списке, с категориями, тегами, избранным, поиском, сортировкой и перетаскиванием. Icon Studio предлагает большую библиотеку и личные изображения.\n\nИмпортируйте совместимые форматы Google Authenticator, 2FAS, Ente, Aegis, Bitwarden, Keya, OTP Auth, Proton Authenticator и Stratum с помощью отдельных процессов или автоматического импорта. Экспортируйте совместимые учетные записи через QR или зашифрованный файл JM.\n\nJM Secure Notebook хранит личные и связанные защищенные карточки: учетные данные, свои поля, форматированные описания, платежные карты, PIN и банковские сведения. JM Secure Lens распознает данные локально без облака. Записи eSIM и Wi-Fi сохраняют совместимые данные и локально создают QR.\n\nСоздавайте шифрованные резервные копии учетных записей, Notebook или всего хранилища, используйте Центральную библиотеку и выборочно восстанавливайте данные между Android, iPhone и iPad. App Lock использует аутентификацию устройства. Без учетной записи JM, аналитики, рекламы, отслеживания и облака разработчика."
+    },
+    "vi": {
+      "name": "JM Authenticator",
+      "brief": "Trình xác thực ngoại tuyến và kho mã hóa riêng tư.",
+      "full": "Giữ mã xác minh và thông tin nhạy cảm trong tầm kiểm soát của bạn. JM Authenticator tạo ngoại tuyến mã TOTP, HOTP, Steam Guard, Yandex OTP và mOTP. Thêm tài khoản bằng camera, hình ảnh, tệp hoặc khóa thủ công; sắp xếp bằng chế độ Tiêu chuẩn hoặc Nhóm, Lưới hoặc Danh sách, danh mục, thẻ, yêu thích, tìm kiếm, sắp xếp và kéo thả. Icon Studio có thư viện lớn và tùy chỉnh ảnh cá nhân.\n\nNhập các định dạng tương thích từ Google Authenticator, 2FAS, Ente, Aegis, Bitwarden, Keya, OTP Auth, Proton Authenticator và Stratum bằng quy trình riêng hoặc Nhập Tự động. Xuất tài khoản tương thích bằng QR hoặc tệp JM được mã hóa.\n\nJM Secure Notebook lưu Thẻ Cá nhân và Thẻ Bảo mật liên kết với tài khoản, gồm thông tin đăng nhập, trường tùy chỉnh, mô tả định dạng, thẻ thanh toán, PIN và thông tin ngân hàng. JM Secure Lens đề xuất dữ liệu bằng nhận dạng cục bộ ngoại tuyến. Bản ghi eSIM và Wi-Fi giữ thông tin tương thích và tạo lại QR cục bộ.\n\nTạo bản sao lưu mã hóa cho tài khoản, Notebook hoặc toàn bộ kho, xem Thư viện Trung tâm và khôi phục chọn lọc giữa Android, iPhone và iPad. App Lock dùng xác thực thiết bị. Không tài khoản JM, phân tích, quảng cáo, theo dõi hay đám mây của nhà phát triển."
+    },
+    "zh-Hans": {
+      "name": "JM Authenticator",
+      "brief": "私密离线验证器与加密信息保险库。",
+      "full": "将验证码和日常敏感信息掌握在自己手中。JM Authenticator 可离线生成 TOTP、HOTP、Steam Guard、Yandex OTP 和 mOTP 验证码。通过相机、图片、文件或手动密钥添加账户，并使用标准或分组模式、网格或列表、分类、标签、收藏、搜索、排序和拖放进行整理。Icon Studio 提供大型内置图库和个人图片定制。\n\n通过专用流程或自动导入来读取兼容的 Google Authenticator、2FAS、Ente、Aegis、Bitwarden、Keya、OTP Auth、Proton Authenticator 和 Stratum 格式。可通过二维码或加密 JM 文件导出兼容账户。\n\nJM Secure Notebook 可保存个人卡片及账户关联安全卡片，包括凭据、自定义字段、格式化说明、支付卡、PIN 和银行信息。JM Secure Lens 使用设备上的离线识别提出卡片与银行字段。安全 eSIM 与 Wi-Fi 记录保存兼容凭据并在本机重新生成二维码。\n\n创建账户、Notebook 或完整保险库的加密备份，使用中央备份库，并在 Android、iPhone 和 iPad 间选择性恢复兼容数据。App Lock 使用设备认证。无需 JM 账户，不含分析、广告、跟踪或开发者云同步。"
+    },
+    "zh-Hant": {
+      "name": "JM Authenticator",
+      "brief": "私密離線驗證器與加密資訊保險庫。",
+      "full": "將驗證碼和日常敏感資訊掌握在自己手中。JM Authenticator 可離線產生 TOTP、HOTP、Steam Guard、Yandex OTP 和 mOTP 驗證碼。透過相機、圖片、檔案或手動金鑰新增帳戶，並使用標準或分組模式、格狀或清單、類別、標籤、最愛、搜尋、排序和拖放進行整理。Icon Studio 提供大型內建圖庫與個人圖片自訂。\n\n透過專用流程或自動匯入讀取相容的 Google Authenticator、2FAS、Ente、Aegis、Bitwarden、Keya、OTP Auth、Proton Authenticator 和 Stratum 格式。可透過 QR 碼或加密 JM 檔案匯出相容帳戶。\n\nJM Secure Notebook 可保存個人卡片及帳戶連結安全卡片，包括憑證、自訂欄位、格式化說明、付款卡、PIN 和銀行資訊。JM Secure Lens 使用裝置上的離線辨識提出卡片與銀行欄位。安全 eSIM 與 Wi-Fi 記錄保存相容憑證並在本機重新產生 QR 碼。\n\n建立帳戶、Notebook 或完整保險庫的加密備份，使用中央備份庫，並在 Android、iPhone 和 iPad 間選擇性還原相容資料。App Lock 使用裝置驗證。無須 JM 帳戶，不含分析、廣告、追蹤或開發者雲端同步。"
+    }
+  },
+  "reviewerInstructions": [
+    "No JM account, registration or network connection is required. Launch the app and continue through the local welcome flow.",
+    "Use fictional data only. Add a test TOTP account manually or scan a safe synthetic otpauth QR code, then confirm that the code changes offline.",
+    "Open Settings > Security & app lock. Device authentication depends on the review device having a PIN, pattern or biometric method already configured.",
+    "Create a fictional Personal Card in JM Secure Notebook. Do not enter real payment, banking, eSIM or Wi-Fi credentials.",
+    "Create an encrypted internal test backup, open the Central Backup Library and preview restoration. The password is chosen by the reviewer and is not recoverable by JM.",
+    "Camera permission is optional until a camera workflow is opened. File and image access uses Android system pickers. Denying camera permission still leaves manual enrollment available.",
+    "Android screen-capture protection may prevent store-review screenshots while protected content is visible; approved listing screenshots must be captured through the authorized synthetic-data workflow."
+  ],
+  "privacyAndPermissions": {
+    "developerDataCollection": "The production app does not transmit vault content to the developer and contains no analytics, advertising, tracking, crash-reporting service or developer-operated cloud sync.",
+    "camera": "Runtime camera access is used for QR enrollment and transfer, personal icon photos, JM Secure Lens local OCR, eSIM QR and Wi-Fi QR capture. Processing is local.",
+    "biometric": "USE_BIOMETRIC allows Android system authentication for optional App Lock and sensitive actions. JM receives the result and does not access or store biometric templates.",
+    "filesAndImages": "The app uses explicit Android document/image pickers and URI grants. It does not request broad external-storage access.",
+    "network": "The Android release configuration removes INTERNET, ACCESS_NETWORK_STATE and advertising-ID permissions.",
+    "backup": "Android application backup and device transfer are disabled for app-private data. Users explicitly create password-encrypted JM backup files.",
+    "clipboard": "Copied codes and sensitive values are marked sensitive where Android supports it and cleared on an ownership-checked, best-effort timer. Other apps or the operating system can still retain pasted content.",
+    "purchase": "The planned one-time paid download is processed by Huawei AppGallery. The app contains no HMS payment integration, subscription, free trial or in-app purchase."
+  },
+  "encryptionInformation": {
+    "localStorage": "Android Keystore-protected key material with authenticated encrypted local storage; no claim that hardware-backed storage exists on every device.",
+    "otp": "Local HMAC/OTP generation including SHA-family profiles; mOTP uses its specified MD5 construction and Yandex OTP uses its specified SHA-256/HMAC profile.",
+    "jmbackup": "AES-256-GCM with PBKDF2-HMAC-SHA256 at 600,000 iterations.",
+    "jmvaultAndJmnotes": "AES-256-GCM with Argon2id (64 MiB, three operations) through the bundled cryptographic implementation.",
+    "imports": "Supported third-party encrypted imports use the algorithms required by their formats, including libsodium Argon2id/secretstream for compatible Ente exports and bounded scrypt for compatible Aegis exports.",
+    "declarationGuard": "Provide this factual inventory if requested. Do not assert a legal exemption or territory clearance without the competent determination."
+  },
+  "assets": {
+    "approvedIconSource": "../authenticator/assets/branding/jm-app-icon.png (1024 x 1024 PNG, inspected from the actual Flutter application)",
+    "icon": "Export the approved source without redesign as a 512 x 512 square PNG, maximum 2 MB. Confirm the live AppGallery validator before entry.",
+    "screenshots": "Prepare 4-5 authentic Android portrait screenshots at 450 x 800 pixels, PNG or JPEG, maximum 2 MB each. Huawei documentation reviewed allows 3-8 screenshots. Use only fictional demonstration data and the actual Android UI.",
+    "requiredScenes": [
+      "Home in a populated Grid or List view with fictional accounts",
+      "Grouped organization, categories or Icon Studio",
+      "JM Secure Notebook with fictional Personal and linked Secure Cards",
+      "Encrypted Backup Library or selective restore preview",
+      "JM Secure Lens review or secure eSIM/Wi-Fi workflow using fictional data"
+    ],
+    "exclusions": "Do not use iPhone screenshots, Apple badges, AutoFill or Website Discovery claims, real secrets, real cards, real banking data, real eSIM credentials or real Wi-Fi credentials."
+  },
+  "pendingCaptainDecisions": [
+    "Vietnam price and initial release territories",
+    "Final Huawei-compatible device scope after representative EMUI verification",
+    "Final localized language availability in the live AppGallery console",
+    "Approval of authentic Android screenshots and the exact production artifact",
+    "Territory-specific encryption, trader, tax and legal determinations"
+  ]
+}

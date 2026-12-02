@@ -145,6 +145,8 @@
             <option value="de" lang="de">🇩🇪 Deutsch</option>
             <option value="es" lang="es">🇪🇸 Español</option>
             <option value="fr" lang="fr">🇫🇷 Français</option>
+            <option value="pt" lang="pt">🇵🇹 Português</option>
+            <option value="ru" lang="ru">🇷🇺 Русский</option>
             <option value="vi" lang="vi">🇻🇳 Tiếng Việt</option>
             <option value="zh-Hans" lang="zh-Hans">🇨🇳 简体中文</option>
             <option value="zh-Hant" lang="zh-Hant">🇹🇼 繁體中文</option>
@@ -156,8 +158,8 @@
     <div class="hero">
       <p class="eyebrow">Help &amp; contact</p>
       <h1>JM Authenticator Support</h1>
-      <p class="intro">Welcome. This page helps you get started with JM Authenticator, keep your accounts safely backed up, move accounts between apps and personalize your account icons. If you need further help, we're happy to help.</p>
-      <p class="guide-callout"><strong>Step-by-step help:</strong> the <a href="/jm-authenticator/guide/">JM Authenticator User Guide</a> shows how to add accounts, use codes, back up and restore, and import accounts.</p>
+      <p class="intro">Help for JM Authenticator on iPhone, iPad and Android: authentication codes, account organization, Secure Notebook, encrypted backups, transfers, Secure Lens, eSIM and Wi-Fi records.</p>
+      <p class="guide-callout"><strong>Step-by-step help:</strong> the <a href="/jm-authenticator/guide/">JM Authenticator User Guide</a> covers the complete shared feature set and identifies Apple-only controls.</p>
     </div>
     <div class="facts" aria-label="Support at a glance">
       <div class="fact"><strong>Email support</strong><p>Write to <a href="mailto:support@jegprofil.info">support@jegprofil.info</a> with questions about using JM Authenticator.</p></div>
@@ -173,7 +175,8 @@
           <li><a href="#backups">03 · Backup &amp; restore</a></li>
           <li><a href="#transfers">04 · Import &amp; export</a></li>
           <li><a href="#icon-studio">05 · Icon Studio</a></li>
-          <li><a href="#security">06 · Security &amp; privacy</a></li>
+          <li><a href="#secure-information">06 · Secure information</a></li>
+          <li><a href="#security">07 · Security &amp; privacy</a></li>
         </ol>
       </nav>
       <article id="support" aria-label="JM Authenticator support" tabindex="-1">
@@ -183,7 +186,7 @@
           <p class="contact-email"><a href="mailto:support@jegprofil.info">support@jegprofil.info</a></p>
           <p>To help us assist you, please include:</p>
           <ul>
-            <li>your device model, such as iPhone or iPad, and its iOS or iPadOS version;</li>
+            <li>your device model and its iOS, iPadOS or Android version;</li>
             <li>the JM Authenticator version, shown in Settings;</li>
             <li>a short description of the problem and the steps that lead to it.</li>
           </ul>
@@ -192,7 +195,7 @@
         <section id="getting-started" aria-labelledby="getting-started-title">
           <h2 id="getting-started-title">02. Getting started</h2>
           <p>Step-by-step instructions: <a href="/jm-authenticator/guide/#add-account">User Guide — Add an account</a>.</p>
-          <p>JM Authenticator generates time-based one-time passwords (TOTP), the six- to eight-digit verification codes that many websites and apps use for two-factor authentication.</p>
+          <p>JM Authenticator supports time-based TOTP, counter-based HOTP, Steam Guard, Yandex OTP and mOTP. Codes are generated locally and each method keeps its own verified parameters.</p>
           <h3>Adding an account</h3>
           <ul>
             <li><strong>Scan a QR code</strong> — when a service shows a two-factor setup QR code, choose <em>Scan QR code</em> and point your camera at it. Scanning stays on your device.</li>
@@ -200,7 +203,7 @@
             <li><strong>Choose from Files</strong> — select a saved QR code image (PNG, JPEG or HEIC, up to 8 MB).</li>
             <li><strong>Enter a setup key</strong> — if the service offers a text key instead, enter the service name, account name and key manually.</li>
           </ul>
-          <p>Standard <code>otpauth</code> TOTP setup codes are supported. Counter-based (HOTP) codes are not supported.</p>
+          <p>Compatible <code>otpauth</code> TOTP, HOTP and Steam setup codes are recognized. Yandex OTP and mOTP can be enrolled manually with their required PIN and key.</p>
           <h3>Using verification codes</h3>
           <p>Each code is valid for a short period, usually 30 seconds, and a countdown shows when the next code appears. Copy the code, then paste it into the service that asks for it. A copied code is cleared from the clipboard within 30 seconds or when the code expires.</p>
           <h3>If a code is rejected</h3>
@@ -210,7 +213,7 @@
         <section id="backups" aria-labelledby="backups-title">
           <h2 id="backups-title">03. Backup &amp; restore</h2>
           <p>Step-by-step instructions: <a href="/jm-authenticator/guide/#backup">User Guide — Create a backup</a> and <a href="/jm-authenticator/guide/#restore">Restore a backup</a>.</p>
-          <p>JM Authenticator does not provide a cloud backup. To protect your accounts against loss of your device, create encrypted backups in <em>Settings → Encrypted backups</em>.</p>
+          <p>JM Authenticator does not operate a cloud backup service. To protect your information against loss of your device, create encrypted backups in <em>Settings → Encrypted backups</em>. The Central Backup Library combines backup history and discovery of supported files you choose to make accessible.</p>
           <h3>Backup types</h3>
           <dl>
             <dt>External backup (recommended)</dt><dd>Saves an encrypted <code>.jmbackup</code> file to a location you choose, such as a folder in Files or iCloud Drive. External backups are easy to transfer and restore on another device.</dd>
@@ -218,10 +221,10 @@
             <dt>Both</dt><dd>Creates an internal copy and lets you save an external copy at the same time.</dd>
           </dl>
           <h3>Backup passwords</h3>
-          <p>Every backup is protected by a password of at least 12 characters that you choose. Use a long, unique password. You need the same password to restore your accounts later.</p>
+          <p>Every encrypted backup is protected by a password you choose. Use a long, unique password. You need the same password to restore it later.</p>
           <p class="note"><strong>Keep your backup file and its password safe. Backup passwords are not saved by the app, and a forgotten backup password cannot be recovered</strong> — not by JM Authenticator and not by support.</p>
           <h3>Restoring a backup</h3>
-          <p>Select a backup from the backup history or choose a backup file, then enter its password. Before anything is imported, the app shows how many accounts are in the backup and how many are new. Restoring adds accounts that are not yet in the app; existing accounts are kept, and exact duplicates are skipped.</p>
+          <p>Select a backup from the library or choose a backup file, then enter its password. Review the contents and select supported records before restoring. Existing local information is protected; duplicates and conflicts are skipped or reported according to the record type.</p>
           <p>Before deleting the app or changing devices, save an external backup and confirm that you still know its password.</p>
         </section>
         <section id="transfers" aria-labelledby="transfers-title">
@@ -233,13 +236,14 @@
             <dt>Google Authenticator</dt><dd>In Google Authenticator, use <em>Transfer accounts → Export accounts</em>, then scan every QR code shown, or select screenshots of them. Google Authenticator migration formats version 1 and 2 are supported.</dd>
             <dt>2FAS Authenticator</dt><dd>Choose a <code>.2fas</code> backup file and enter its password if it is protected. 2FAS backup schema versions 3 and 4 are supported.</dd>
             <dt>Ente Auth</dt><dd>Choose an Ente Auth export in encrypted (recommended) or plain-text format. Plain HTML exports are not supported.</dd>
+            <dt>Other dedicated imports</dt><dd>Supported formats also include Aegis, Bitwarden Authenticator, Keya Authenticator, OTP Auth, Proton Authenticator and Stratum Authenticator. Automatic Import recognizes compatible supported files and routes them to the appropriate local preview.</dd>
           </dl>
-          <p>Only standard TOTP accounts can be imported. HOTP, Steam and other unsupported account types are skipped, and the app explains which entries cannot be imported. Because other apps can change their export formats, not every version of their exports may be supported.</p>
+          <p>Compatible imports can preserve TOTP, HOTP or Steam records and, from supported Aegis records, mOTP or Yandex OTP. Unsupported entries stay unselectable and are explained before confirmation. Other apps can change their export formats, so not every version is supported.</p>
           <p>QR screenshots contain your authentication secrets. After you have verified the import, delete such screenshots from Photos, including <em>Recently Deleted</em>.</p>
           <h3>Exporting</h3>
           <ul>
-            <li><strong>Export as QR codes</strong> — shows Google Authenticator–compatible transfer QR codes after you confirm with Face ID, Touch ID or your device passcode. Only 30-second TOTP accounts with 6 or 8 digits can be exported this way, and JM labels and icons are not transferred. Whether another app accepts these codes depends on that app.</li>
-            <li><strong>Export to encrypted file</strong> — saves the selected accounts to a password-protected file that you can later restore in JM Authenticator.</li>
+            <li><strong>Export as QR codes</strong> — shows Google Authenticator–compatible transfer QR codes after fresh device authentication. Compatible TOTP and HOTP records can be exported; Steam, PIN-based methods and non-30-second time profiles are excluded. JM organization and icons are not transferred.</li>
+            <li><strong>Export to encrypted file</strong> — saves selected accounts to a password-protected file for later JM restoration.</li>
           </ul>
           <p>Anyone who scans exported QR codes may gain access to those accounts. Treat them as sensitive credentials.</p>
         </section>
@@ -256,17 +260,27 @@
           </ul>
           <p>Processed icons are stored securely with your accounts and included in encrypted JM backups. Your original photos are not changed or deleted.</p>
         </section>
+        <section id="secure-information" aria-labelledby="secure-information-title">
+          <h2 id="secure-information-title">06. Secure information</h2>
+          <h3>JM Secure Notebook</h3>
+          <p>Create independent Personal Cards or Secure Cards linked to one or more accounts. Credential Sections, Custom Fields, Additional Info Cards and formatted descriptions let you keep related information together. Payment cards, PINs and extended banking information use protected display and copy controls.</p>
+          <h3>JM Secure Lens</h3>
+          <p>Secure Lens reads supported payment-card and banking text with the device camera and local OCR. Review and correct every proposed field before saving; PINs are entered manually. Images are not uploaded to a cloud recognition service.</p>
+          <h3>Secure eSIM and Wi-Fi access</h3>
+          <p>Scan or manually enter compatible eSIM activation and Wi-Fi access credentials, organize them like other accounts and retrieve their QR codes offline. JM preserves credentials; it does not activate a mobile plan, configure a router or connect another device automatically.</p>
+        </section>
         <section id="security" aria-labelledby="security-title">
-          <h2 id="security-title">06. Security &amp; privacy</h2>
+          <h2 id="security-title">07. Security &amp; privacy</h2>
           <p>Security options are in <em>Settings → Security &amp; app lock</em>.</p>
           <dl>
-            <dt>App Lock</dt><dd>Requires Face ID, Touch ID or your device passcode before your accounts are shown. Authentication is performed by iOS; JM Authenticator does not access or store biometric data.</dd>
+            <dt>App Lock</dt><dd>Uses the device authentication made available by iOS, iPadOS or Android before protected information is shown. JM Authenticator receives the result and does not access or store biometric templates.</dd>
             <dt>Lock when returning to the app</dt><dd>Requires authentication again after you leave JM Authenticator.</dd>
             <dt>Auto-lock after inactivity</dt><dd>Locks the app after a period of inactivity that you choose, even while it remains open.</dd>
             <dt>Hide authentication codes by default</dt><dd>Keeps codes hidden until you tap to reveal them. Countdown timers remain visible.</dd>
           </dl>
           <p>When the app moves to the background, its content is covered so that your accounts and codes are not visible in the app switcher.</p>
-          <p>If Face ID or Touch ID changes or becomes unavailable, use your device passcode. There is no bypass or remote reset, so keep your device passcode and an external backup available.</p>
+          <p>If biometric authentication changes or becomes unavailable, use an operating-system fallback when offered. There is no JM account, bypass or remote reset, so keep your device credential and an external backup available.</p>
+          <p>On iPhone and iPad, verification-code AutoFill and Website Discovery can associate supported accounts with websites. These features are not available in the Android edition.</p>
           <p>JM Authenticator contains no analytics, advertising or tracking, and it does not send your accounts or codes to the developer. For full details, read the <a href="/jm-authenticator/privacy/">JM Authenticator Privacy Policy</a>.</p>
         </section>
       </article>

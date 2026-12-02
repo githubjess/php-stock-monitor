@@ -24,6 +24,8 @@ const flags = {
   de: () => '<svg viewBox="0 0 5 3" preserveAspectRatio="none"><path fill="#000" d="M0 0h5v1H0z"/><path fill="#D00" d="M0 1h5v1H0z"/><path fill="#FFCE00" d="M0 2h5v1H0z"/></svg>',
   es: () => '<svg viewBox="0 0 3 2" preserveAspectRatio="none"><path fill="#AA151B" d="M0 0h3v2H0z"/><path fill="#F1BF00" d="M0 .5h3v1H0z"/></svg>',
   fr: () => '<svg viewBox="0 0 3 2" preserveAspectRatio="none"><path fill="#002395" d="M0 0h1v2H0z"/><path fill="#fff" d="M1 0h1v2H1z"/><path fill="#ED2939" d="M2 0h1v2H2z"/></svg>',
+  pt: () => '<svg viewBox="0 0 30 20"><path fill="#046A38" d="M0 0h12v20H0z"/><path fill="#DA291C" d="M12 0h18v20H12z"/><circle cx="12" cy="10" r="3.4" fill="#FFCD00"/></svg>',
+  ru: () => '<svg viewBox="0 0 3 2" preserveAspectRatio="none"><path fill="#fff" d="M0 0h3v.667H0z"/><path fill="#0039A6" d="M0 .667h3v.666H0z"/><path fill="#D52B1E" d="M0 1.333h3V2H0z"/></svg>',
   vi: () => `<svg viewBox="0 0 30 20"><path fill="#DA251D" d="M0 0h30v20H0z"/><polygon fill="#FF0" points="${starPoints(15, 10, 6, 2.3, 5)}"/></svg>`,
   "zh-Hans": () => `<svg viewBox="0 0 30 20"><path fill="#EE1C25" d="M0 0h30v20H0z"/><g fill="#FF0"><polygon points="${starPoints(5, 5, 3, 1.15, 5)}"/><polygon points="${starPoints(10, 2, 1, .38, 5, -54)}"/><polygon points="${starPoints(12, 4, 1, .38, 5, -72)}"/><polygon points="${starPoints(12, 7, 1, .38, 5, -108)}"/><polygon points="${starPoints(10, 9, 1, .38, 5, -126)}"/></g></svg>`,
   "zh-Hant": () => `<svg viewBox="0 0 30 20"><path fill="#FE0000" d="M0 0h30v20H0z"/><path fill="#000095" d="M0 0h15v10H0z"/><polygon fill="#fff" points="${starPoints(7.5, 5, 3.75, 2.15, 12)}"/><circle cx="7.5" cy="5" r="2.1" fill="#000095"/><circle cx="7.5" cy="5" r="1.75" fill="#fff"/></svg>`,

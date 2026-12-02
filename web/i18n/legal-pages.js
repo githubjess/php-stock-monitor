@@ -1,5 +1,5 @@
 // Only reviewed routes are linked. Each language opens the same page in that language.
-const impressumLanguages = ["en", "de", "es", "fr", "vi", "zh-Hans", "zh-Hant"];
+const impressumLanguages = ["en", "de", "es", "fr", "pt", "ru", "vi", "zh-Hans", "zh-Hant"];
 
 export const legalPages = {
   privacy: {

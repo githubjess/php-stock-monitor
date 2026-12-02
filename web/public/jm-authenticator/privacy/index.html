@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="JM Authenticator Privacy Policy: local authentication codes, Apple Keychain protection, personal images, app lock, encrypted backups, imports and data retention.">
+  <meta name="description" content="JM Authenticator Privacy Policy for iOS, iPadOS and Android: local encrypted storage, sensitive records, camera processing, app lock, clipboard protection, encrypted backups and data retention.">
   <meta name="referrer" content="no-referrer">
   <title>Privacy Policy | JM Authenticator</title>
   <link rel="icon" type="image/x-icon" href="/favicon.ico?v=2">
@@ -152,6 +152,8 @@
             <option value="de" lang="de">🇩🇪 Deutsch</option>
             <option value="es" lang="es">🇪🇸 Español</option>
             <option value="fr" lang="fr">🇫🇷 Français</option>
+            <option value="pt" lang="pt">🇵🇹 Português</option>
+            <option value="ru" lang="ru">🇷🇺 Русский</option>
             <option value="vi" lang="vi">🇻🇳 Tiếng Việt</option>
             <option value="zh-Hans" lang="zh-Hans">🇨🇳 简体中文</option>
             <option value="zh-Hant" lang="zh-Hant">🇹🇼 繁體中文</option>
@@ -190,83 +192,96 @@
       <article id="policy" aria-label="JM Authenticator privacy policy" tabindex="-1">
         <section id="scope" aria-labelledby="scope-title">
           <h2 id="scope-title">01. Scope &amp; publisher</h2>
-          <p>This policy describes how JM Authenticator handles information on Apple devices, including local authentication, account icons, device authentication, backups, imports and transfers. File providers and services you choose have their own privacy policies.</p>
+          <p>This policy describes how JM Authenticator handles information on iPhone, iPad and Android devices, including authentication accounts, JM Secure Notebook, Secure Lens, eSIM and Wi-Fi records, device authentication, backups, imports and transfers. File providers, operating-system services and marketplaces have their own privacy policies.</p>
           <dl>
             <dt>Publisher’s legal identity</dt><dd>Jesus Gerardo Macias De La Rosa</dd>
             <dt>Privacy contact email</dt><dd><a href="mailto:privacy@jegprofil.info">privacy@jegprofil.info</a></dd>
-            <dt>Effective date</dt><dd>1 November 2026</dd>
+            <dt>Effective date</dt><dd>1 December 2026</dd>
           </dl>
-          <p>No JM account or registration is required. Authentication codes are generated locally on your device; no network connection is required.</p>
+          <p>No JM account or registration is required. Authentication codes are generated locally on your device; the production app does not require network access for its app functions.</p>
           <p>JM Authenticator does not collect or transmit your authentication accounts, secret keys or generated codes to the developer. The app contains no analytics, advertising, tracking, telemetry or crash-reporting services, and it does not track you across apps or websites.</p>
-          <p>If you have chosen in your device settings to share analytics or crash information with app developers, Apple may provide information to the developer under Apple’s own privacy policy. JM Authenticator does not control that setting.</p>
+          <p>Your operating system or marketplace may separately process device, diagnostic, purchase or download information under its own settings and privacy terms. JM Authenticator does not control those services.</p>
         </section>
         <section id="local-data" aria-labelledby="local-data-title">
           <h2 id="local-data-title">02. Local authentication data</h2>
-          <p>The app processes authentication secrets and associated account information to generate authentication codes on your device. If you create custom account icons, the processed icons are also part of your stored account data.</p>
-          <p>App preferences and backup-history information are stored locally. Backup passwords are not saved by the app.</p>
+          <p>The app processes OTP secrets, counters, PINs and associated account information to generate TOTP, HOTP, Steam Guard, Yandex OTP and mOTP codes on your device. Account information may include names, categories, tags, favorites, ordering, icons and personal images.</p>
+          <p>JM Secure Notebook can store user-entered credential sections, custom fields, formatted descriptions, telephone and email information, Personal Cards and account-linked Secure Cards. These records can include payment-card numbers, expiration dates, security codes, PINs, IBANs, BICs, account and routing information and other sensitive information you choose to enter.</p>
+          <p>eSIM activation records can contain carrier activation credentials. Wi-Fi access records can contain network names, authentication types, passwords and hidden-network settings. Treat both as sensitive credentials.</p>
+          <p>App preferences, account organization, Notebook order and backup-history information are stored locally. Backup passwords are not saved by the app.</p>
         </section>
         <section id="storage" aria-labelledby="storage-title">
           <h2 id="storage-title">03. Secure storage</h2>
-          <p>Authentication secrets, account information and processed custom icons are stored in the secure vault using Apple Keychain protection. Vault items are restricted to this device, are accessible only while the device is unlocked, and are not synchronized through iCloud Keychain.</p>
-          <p>App preferences and backup-history information are kept in the same protected storage. A small number of non-sensitive display preferences, such as whether the welcome screen is shown, use standard app preferences. Secure storage does not mean that deleting an active account removes every previous snapshot or backup; see <a href="#retention">Retention &amp; deletion</a>.</p>
+          <p>Authentication secrets, account and Notebook information, eSIM and Wi-Fi credentials, processed personal icons, protected preferences and backup history are stored in the local secure vault.</p>
+          <ul>
+            <li><strong>iPhone and iPad:</strong> vault data uses Apple Keychain protection, is device-only, is accessible while the device is unlocked and is not synchronized through iCloud Keychain.</li>
+            <li><strong>Android:</strong> vault data uses encrypted local storage with key material protected through Android Keystore. The app does not claim that every device provides hardware-backed key storage.</li>
+          </ul>
+          <p>A small number of non-sensitive display or onboarding preferences may use standard app preferences. Secure storage does not mean that deleting an active record removes every previous snapshot, exported QR image or backup; see <a href="#retention">Retention &amp; deletion</a>.</p>
         </section>
         <section id="camera-photos" aria-labelledby="camera-photos-title">
           <h2 id="camera-photos-title">04. Camera &amp; photos</h2>
-          <p>You may select existing images or take photographs to create account icons. Processed icons are stored in the secure vault and included in encrypted JM backups.</p>
-          <p>The camera is also used to scan account setup and transfer QR codes. QR images selected from Photos or Files are processed locally to extract account credentials.</p>
+          <p>You may select existing images or take photographs to create account icons. Processed icons are stored in the secure vault and can be included in encrypted JM backups.</p>
+          <p>The camera is also used to scan account setup and transfer QR codes, eSIM activation codes and Wi-Fi access codes. QR images selected from Photos or Files are processed locally to extract supported credentials.</p>
+          <p>JM Secure Lens uses the camera and on-device text recognition to propose payment-card and banking details for your review. Card photographs and recognized text are not sent to a cloud OCR service. Recognition results remain editable and are stored only when you choose to save them.</p>
+          <p>Camera access is requested when a camera workflow needs it. Images and files are selected through the operating system’s picker rather than broad storage access. Saving a generated eSIM or Wi-Fi QR image to Photos is an explicit action and places that image outside the encrypted vault.</p>
           <p>Taking a photo for an account icon creates a temporary image file. The app attempts to clean up this file, but crashes, interruptions or deletion failures may leave temporary files behind. Cleanup is not guaranteed, and temporary files are not guaranteed to be deleted immediately.</p>
           <p>Selected original photos are not deleted by the app. Deleting an account or its processed icon does not delete the original photo you selected.</p>
         </section>
         <section id="device-auth" aria-labelledby="device-auth-title">
           <h2 id="device-auth-title">05. App lock, Face ID, Touch ID &amp; privacy protection</h2>
-          <p>You can turn on an optional app lock. When it is enabled, the app asks for Apple’s device authentication — Face ID, Touch ID or your device passcode — before showing your accounts. Authentication is performed by iOS. JM Authenticator does not access or store biometric templates.</p>
+          <p>You can turn on an optional app lock. When it is enabled, the app asks the operating system to authenticate you using the device methods it makes available, such as Face ID, Touch ID, Android biometrics, PIN, pattern or device passcode. Authentication is performed by the operating system. JM Authenticator receives the result and does not access or store biometric templates.</p>
           <p>With app lock enabled, the app can lock again when you return to it and can lock automatically after a period of inactivity that you choose, even while the app remains open.</p>
           <p>You can choose to hide authentication codes until you reveal them. When the app becomes inactive or moves to the background, it covers its content so that accounts and codes are not visible in the app switcher.</p>
-          <p>Google-compatible QR export requires fresh device authentication. The separate single-account setup QR screen relies on the existing app lock without an additional authentication prompt.</p>
+          <p>Google-compatible QR export requires fresh device authentication. A separate single-record QR display can rely on the current app-lock state without an additional prompt. Android also requests operating-system protection against screenshots and display in the recent-apps view; operating-system behavior ultimately controls enforcement.</p>
         </section>
         <section id="backups" aria-labelledby="backups-title">
           <h2 id="backups-title">06. Encrypted backups</h2>
           <p>JM backup files are password-encrypted. Backup passwords are not saved by the app. Store your backup password carefully.</p>
           <p>When you create a backup, you choose where it is saved:</p>
           <ul>
-            <li><strong>Internal</strong> — the encrypted backup is stored locally in the app’s private storage on this device. Internal backups are excluded from iCloud and device backups and are removed when the app is deleted. Because they stay on the same device, they cannot protect you against loss, theft or destruction of that device.</li>
-            <li><strong>External</strong> — you save the encrypted backup file to a destination you select, such as a folder in Files or a file provider. JM Authenticator does not control that destination. If you choose a cloud-backed file provider, that provider may upload the file according to its own settings and privacy policy.</li>
+            <li><strong>Internal</strong> — the encrypted backup is stored locally in the app’s private storage on this device. Internal backups are excluded from supported operating-system backup and device-transfer mechanisms and are expected to be removed with the app’s private files when the app is deleted. Because they stay on the same device, they cannot protect you against loss, theft or destruction of that device.</li>
+            <li><strong>External</strong> — you save the encrypted backup file to a destination you select through the system file interface. JM Authenticator does not control that destination. If you choose a cloud-backed file provider, that provider may upload the file according to its own settings and privacy policy.</li>
             <li><strong>Both</strong> — the app creates an internal copy and lets you save an external copy.</li>
           </ul>
-          <p>Processed custom account icons are included in encrypted JM backups. Internal backups and backup-history information do not expire automatically.</p>
+          <p>Depending on the chosen scope, encrypted JM backups can contain selected accounts, Secure Notebook records, organization and display information, processed personal icons, eSIM records, Wi-Fi records or the complete portable environment. Internal backups and backup-history information do not expire automatically.</p>
           <p>Backup history is stored locally and may include export time, account count, filename, destination information, a file fingerprint, and a file reference used to reopen the backup when permitted by the file provider. Saving to both internal and external destinations creates separate history records.</p>
         </section>
         <section id="transfers" aria-labelledby="transfers-title">
           <h2 id="transfers-title">07. Importing, restoring &amp; exported QR codes</h2>
-          <p>You can import accounts from Google Authenticator transfer QR codes and from supported 2FAS and Ente Auth export files. Only supported formats can be imported, and files that exceed the app’s size or security limits are declined. Not every export format or version of these apps is supported.</p>
+          <p>Dedicated and Automatic Import workflows support compatible exports from Google Authenticator, 2FAS, Ente Auth, Aegis, Bitwarden, Keya, OTP Auth, Proton Authenticator and Stratum. Only recognized records and format versions can be imported; files that exceed the app’s size or security limits are declined.</p>
           <p>Imports are processed locally on your device. Transfer QR codes are read with the camera or from images you select; import files are read directly from the location you choose in Files. The app does not keep a copy of the selected image or file, and it does not record imported files in backup history. The original file remains where you stored it.</p>
-          <p>To restore, you select an encrypted JM backup and enter its password. Restoring and importing add accounts that are not yet in the app. Existing accounts are not replaced, and accounts that are already present are skipped as duplicates.</p>
+          <p>To restore, you select an encrypted JM backup and enter its password. A preview lets you choose supported records. Restore is merge-oriented: existing local data is protected and duplicates or conflicts are skipped or reported according to the record type.</p>
           <p>Exported QR codes can contain authentication secrets. Anyone who receives or captures those secrets may be able to generate authentication codes for the corresponding accounts. Treat exported QR codes as sensitive credentials.</p>
           <p>QR exports and password-encrypted JM backup files are different transfer formats. The fresh-authentication requirement for Google-compatible QR export and the separate single-account setup QR screen are described under <a href="#device-auth">device authentication</a>.</p>
         </section>
         <section id="clipboard" aria-labelledby="clipboard-title">
           <h2 id="clipboard-title">08. Clipboard</h2>
-          <p>When you copy a verification code, it is placed on the system clipboard so that you can paste it. On iOS, the copied code is marked local-only, so it is not shared with your other devices, and is set to expire after at most 30 seconds or when the code expires, whichever comes first.</p>
+          <p>When you copy a verification code, it is placed on the system clipboard so that you can paste it. It is scheduled to expire after at most 30 seconds or when the code expires, whichever comes first. On iOS, it is marked local-only. On supported Android versions, the clip is marked as sensitive.</p>
           <p>Locking the app, either manually or through a security lock such as inactivity auto-lock, clears a copied code that is still on the clipboard. Moving the app to the background does not clear the code immediately, so you can paste it into another app; it is removed when it expires. The app clears only a code it copied itself and does not remove content copied by other apps.</p>
-          <p>Clipboard clearing relies on iOS clipboard behavior and cannot be guaranteed under every system condition. Other applications may retain codes you paste into them, and clipboard expiry does not remove copies already pasted elsewhere.</p>
+          <p>Some Notebook values can also be copied after an explicit user action and use protected, time-limited handling. Clipboard clearing is best effort and relies on operating-system behavior. Other applications may read or retain values while available or after you paste them, and expiry cannot remove copies already stored elsewhere.</p>
         </section>
         <section id="retention" aria-labelledby="retention-title">
           <h2 id="retention-title">09. Retention &amp; deletion</h2>
           <p class="note"><strong>Deleting an account removes it from the active account list. Previous encrypted snapshots and backups may retain account information.</strong></p>
-          <p>Internal encrypted backups and backup-history information do not expire automatically. External exports, original photos and copies retained by other apps or file providers have separate lifecycles.</p>
+          <p>Internal encrypted backups and backup-history information do not expire automatically. External exports, saved QR images, original photos and copies retained by other apps or file providers have separate lifecycles.</p>
           <h3>Deleting the app</h3>
-          <p>Deleting JM Authenticator removes its internal backups and other files stored in the app’s private storage. Depending on iOS behavior, data protected in Apple Keychain may remain on the device after the app is deleted. Do not rely on deleting the app to erase your accounts, and do not rely on reinstalling it to recover them. To keep your accounts, save an encrypted backup to an external destination before deleting the app or changing devices.</p>
+          <p><strong>iPhone and iPad:</strong> deleting JM Authenticator removes its private files and internal backups. Apple Keychain data may remain on the device after deletion. Do not rely on deletion to erase Keychain data or on reinstallation to recover it.</p>
+          <p><strong>Android:</strong> uninstalling normally removes the app’s private files and secure-storage entries under Android’s application sandbox. Device-maker, operating-system and backup behavior can vary, so do not treat uninstall as a promise of forensic erasure or as a recovery method.</p>
+          <p>Before deleting the app or changing devices, save and verify an encrypted external backup. Delete external backups, exported images and provider copies separately at their locations when you no longer need them.</p>
           <p>JM Authenticator does not receive or maintain copies of your locally stored authentication accounts. You control deletion of your local app data on your device. For privacy questions, contact <a href="mailto:privacy@jegprofil.info">privacy@jegprofil.info</a>.</p>
           <p>Temporary-file cleanup is best-effort. Interruptions, crashes or deletion failures can leave temporary files behind. Deleting an account or a file does not establish comprehensive secure erasure, and this policy does not promise it.</p>
         </section>
         <section id="providers" aria-labelledby="providers-title">
-          <h2 id="providers-title">10. Third-party file providers &amp; this website</h2>
+          <h2 id="providers-title">10. Operating-system, marketplace &amp; website services</h2>
           <p>Cloud-backed file providers may upload exported files according to their own settings and privacy policies. Review the provider and destination you select when saving or sharing an export.</p>
+          <p>Apple App Store and Huawei AppGallery process downloads and any marketplace purchase under their own terms and privacy policies. JM Authenticator does not embed Huawei payment processing, subscriptions, free trials or in-app purchases. A store can provide the publisher with transaction, financial, tax, diagnostic or aggregate information needed to operate the listing without the app transmitting vault contents.</p>
+          <p>The production app contains no analytics, advertising, tracking, telemetry or developer-operated cloud sync. Its dependencies provide local cryptography, secure storage, device authentication, camera, QR recognition, text recognition, image and file handling. The release configuration removes Android internet and advertising-ID permissions.</p>
           <p>This privacy webpage contains no analytics, tracking scripts, cookies, external fonts or third-party content dependencies. When served online, the hosting provider may process request information such as IP addresses and access/error logs. The host’s logging settings and retention are separate from the app’s offline operation.</p>
         </section>
         <section id="contact" aria-labelledby="contact-title">
           <h2 id="contact-title">11. Contact &amp; policy changes</h2>
-          <p>For privacy questions, contact <a href="mailto:privacy@jegprofil.info">privacy@jegprofil.info</a>. Do not send authentication secrets, backup passwords, recovery codes or credential QR codes with your inquiry.</p>
+          <p>For privacy questions or requests concerning information you sent to the publisher, contact <a href="mailto:privacy@jegprofil.info">privacy@jegprofil.info</a>. Do not send authentication secrets, payment-card information, backup files or passwords, recovery codes, eSIM or Wi-Fi credentials, or credential QR codes with your inquiry.</p>
+          <p>JM Authenticator does not operate an account service and cannot access, recover, correct or delete vault data stored only on your device. Use the app and your device or file provider to manage local records and exported files. Support communications are handled separately so the publisher can answer and retain the correspondence as described by the website privacy notice.</p>
           <p>This policy may be updated when the app’s data handling changes. The effective date above identifies when the published policy takes effect.</p>
         </section>
       </article>

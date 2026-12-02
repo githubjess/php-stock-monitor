@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="JM Authenticator User Guide: add accounts, use verification codes, create and restore encrypted backups, and import accounts from Google Authenticator, 2FAS and Ente Auth.">
+  <meta name="description" content="JM Authenticator User Guide for iPhone, iPad and Android: offline codes, organization, Secure Notebook, encrypted backups, imports, Secure Lens, eSIM and Wi-Fi records.">
   <meta name="referrer" content="no-referrer">
   <title>User Guide | JM Authenticator</title>
   <link rel="icon" type="image/x-icon" href="/favicon.ico?v=2">
@@ -193,6 +193,8 @@
             <option value="de" lang="de">🇩🇪 Deutsch</option>
             <option value="es" lang="es">🇪🇸 Español</option>
             <option value="fr" lang="fr">🇫🇷 Français</option>
+            <option value="pt" lang="pt">🇵🇹 Português</option>
+            <option value="ru" lang="ru">🇷🇺 Русский</option>
             <option value="vi" lang="vi">🇻🇳 Tiếng Việt</option>
             <option value="zh-Hans" lang="zh-Hans">🇨🇳 简体中文</option>
             <option value="zh-Hant" lang="zh-Hant">🇹🇼 繁體中文</option>
@@ -204,12 +206,12 @@
     <div class="hero">
       <p class="eyebrow">Step-by-step</p>
       <h1>JM Authenticator User Guide</h1>
-      <p class="intro">Step-by-step instructions for adding accounts, using verification codes, backing up and restoring your accounts, and importing accounts from other authenticator apps.</p>
+      <p class="intro">The complete guide to JM Authenticator on iPhone, iPad and Android. Detailed screenshots currently show the Apple edition; shared workflows use the same JM concepts on Android, with system pickers and authentication adapted to the device.</p>
     </div>
     <div class="facts" aria-label="User Guide at a glance">
       <div class="fact"><strong>Add accounts</strong><p>Scan a QR code, choose an image or enter a setup key.</p></div>
       <div class="fact"><strong>Back up &amp; restore</strong><p>Protect your accounts with password-encrypted backups.</p></div>
-      <div class="fact"><strong>Import from other apps</strong><p>Move accounts from Google Authenticator, 2FAS and Ente Auth.</p></div>
+      <div class="fact"><strong>More than OTP</strong><p>Organize codes, secure information, eSIM and Wi-Fi records in one encrypted environment.</p></div>
     </div>
     <div class="layout">
       <nav class="toc" aria-label="User Guide contents">
@@ -221,7 +223,11 @@
           <li><a href="#backup"><svg class="toc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 19H6.5a4 4 0 0 1-.4-7.98 6 6 0 0 1 11.6-1.5A4.5 4.5 0 0 1 17.5 19H16"/><path d="M12 12v8"/><path d="m9 15 3-3 3 3"/></svg>04 · Create a backup</a></li>
           <li><a href="#restore"><svg class="toc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 19H6.5a4 4 0 0 1-.4-7.98 6 6 0 0 1 11.6-1.5A4.5 4.5 0 0 1 17.5 19H16"/><path d="M12 12v8"/><path d="m9 17 3 3 3-3"/></svg>05 · Restore a backup</a></li>
           <li><a href="#import"><svg class="toc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M12 10v7"/><path d="m9 14 3 3 3-3"/></svg>06 · Import accounts</a></li>
-          <li><a href="#help"><svg class="toc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.4c-.6.3-1 .8-1 1.5v.6"/><path d="M12 17.2h.01"/></svg>07 · Need more help?</a></li>
+          <li><a href="#organize"><svg class="toc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h16"/><circle cx="8" cy="5" r="1"/><circle cx="15" cy="12" r="1"/><circle cx="11" cy="19" r="1"/></svg>07 · Organize &amp; customize</a></li>
+          <li><a href="#notebook"><svg class="toc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6z"/><path d="M9 3v18M12 10h3M12 14h3"/></svg>08 · Secure Notebook</a></li>
+          <li><a href="#secure-records"><svg class="toc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg>09 · Lens, eSIM &amp; Wi-Fi</a></li>
+          <li><a href="#platforms"><svg class="toc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10 5h4M11 19h2"/></svg>10 · Platform differences</a></li>
+          <li><a href="#help"><svg class="toc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.4c-.6.3-1 .8-1 1.5v.6"/><path d="M12 17.2h.01"/></svg>11 · Need more help?</a></li>
         </ol>
       </nav>
       <article id="guide" aria-label="JM Authenticator user guide" tabindex="-1">
@@ -355,11 +361,12 @@
               <figcaption>The new Demo Mail account on the Home screen. Other accounts show demo details.</figcaption>
             </figure>
           </div>
-          <p>Standard <code>otpauth</code> TOTP setup codes are supported. Counter-based (HOTP) codes are not supported. Keep the service’s own recovery codes in a safe place, separately from JM Authenticator.</p>
+          <p>Compatible <code>otpauth</code> TOTP, HOTP and Steam setup codes are supported. Manual enrollment also provides Yandex OTP and mOTP with their required PIN and fixed profiles. Keep each service’s own recovery codes separately from JM Authenticator.</p>
           <p class="back-link"><a href="#chapter-01-overview">↑ Back to chapter overview</a></p>
         </section>
         <section id="security" aria-labelledby="security-title">
           <h2 id="security-title">02. Security &amp; app lock</h2>
+          <p class="note"><strong>Platform note:</strong> the screenshots and Face ID wording in this chapter show iPhone. Android uses its system biometric or device-credential prompt and the same JM app-lock choices.</p>
           <p>JM Authenticator can require Face ID or your device passcode before it shows your accounts. All security options are on one screen: <em>Home → Settings (gear icon) → Security &amp; app lock</em>.</p>
           <p>Four settings work together:</p>
           <ul>
@@ -425,7 +432,7 @@
               <h3 id="security-information">Security information</h3>
               <p><em>App Lock protects access. Learn about storage, clipboard privacy, and recovery limitations.</em> Tap this section to expand it. It explains that:</p>
               <ul>
-                <li><strong>Storage</strong> — Your authentication secrets are stored locally using iOS Keychain protection. JM Authenticator does not send them to the developer. If you save an encrypted backup to a cloud storage provider, that provider may store the encrypted backup.</li>
+                <li><strong>Storage</strong> — Authentication secrets are stored locally using Apple Keychain protection on iPhone/iPad or Android Keystore-backed encrypted storage on Android. JM Authenticator does not send them to the developer. A cloud file provider may store an encrypted backup you explicitly save there.</li>
                 <li><strong>App Lock limits</strong> — App Lock controls access within the app. It does not add biometric-bound encryption to the storage key, and a compromised device may bypass app controls.</li>
                 <li><strong>Device authentication</strong> — if Face ID changes or becomes unavailable, use your device passcode. Removing your device passcode may prevent unlocking until it is restored.</li>
                 <li><strong>Clipboard privacy</strong> — Copied codes are cleared from the clipboard within 30 seconds or when the code expires, subject to the device’s clipboard behavior. Other apps may keep copies of codes you paste into them.</li>
@@ -948,11 +955,49 @@
               </div>
             </div>
           </div>
-          <p>Only standard TOTP accounts can be imported; HOTP, Steam and other unsupported types are skipped. Because other apps can change their export formats, not every version of their exports may be supported.</p>
+          <p>Compatible source records can preserve TOTP, HOTP and Steam; supported Aegis records can also provide mOTP and Yandex OTP. Unsupported rows remain unselectable and are explained before confirmation. Because other apps can change their export formats, not every version is supported.</p>
           <p class="note"><strong>QR screenshots and export files contain your authentication secrets.</strong> After you have checked the import, delete them, including from <em>Recently Deleted</em> in Photos.</p>
         </section>
+        <section id="organize" aria-labelledby="organize-title">
+          <h2 id="organize-title">07. Organize &amp; customize</h2>
+          <h3>Standard and Grouped organization</h3>
+          <p>Use <em>Standard</em> for one ordered account collection or <em>Grouped</em> to work with categories and tags. Switch between Grid and List layouts without changing the saved account order. Search, favorites and sorting help narrow a larger collection.</p>
+          <h3>Drag-and-drop</h3>
+          <p>Enter reorder mode, drag an account or category to its new position and leave reorder mode when finished. Grouped views also let you assign supported accounts to categories. The encrypted organization state is included in complete-environment backups.</p>
+          <h3>Icon Studio</h3>
+          <p>Open an account’s icon controls to choose from the built-in service and symbol library, adjust the background, or use a personal image from Camera, Photos or Files. Crop and refine the image, then use <em>Apply Icon</em> to commit it. The original source image is not modified.</p>
+          <h3>Appearance and language</h3>
+          <p>Choose System, Light or Dark appearance and an available accent palette. JM Authenticator supports English, German, Spanish, French, Portuguese, Russian, Vietnamese, Simplified Chinese and Traditional Chinese.</p>
+        </section>
+        <section id="notebook" aria-labelledby="notebook-title">
+          <h2 id="notebook-title">08. JM Secure Notebook</h2>
+          <p>Open <em>Secure Notebook</em> from Home or Settings. Personal Cards stand on their own; Secure Cards can be linked to one or more accounts so related details stay available in each account’s Notebook view.</p>
+          <h3>Build a card</h3>
+          <p>Add Credential Sections, Custom Fields, Additional Info Cards and formatted descriptions. Supported structured information includes telephone and email details, payment-card information, PINs and extended banking fields such as IBAN, BIC, account and routing information.</p>
+          <h3>Reveal, copy and reorder</h3>
+          <p>Protected values stay concealed until you reveal or deliberately copy them. Copy actions use time-limited protected clipboard handling. Reorder Personal Cards, linked cards and their sections independently; supported ordering is retained in encrypted recovery.</p>
+          <h3>Notebook backups</h3>
+          <p>Create a Notebook-only encrypted backup when you want to move or preserve Notebook data without exporting authentication accounts. A complete JM Secure Vault backup includes both supported account and Notebook information.</p>
+        </section>
+        <section id="secure-records" aria-labelledby="secure-records-title">
+          <h2 id="secure-records-title">09. Secure Lens, eSIM &amp; Wi-Fi</h2>
+          <h3>JM Secure Lens</h3>
+          <p>From a payment-card editor, open Secure Lens and place a fictional or personal card inside the camera frame. Recognition runs on the device. Review both sides when needed, correct every proposed field and save only after checking the result. PIN entry is always manual.</p>
+          <h3>Secure eSIM Activation Management</h3>
+          <p>Scan a compatible activation QR from Camera, Photos or Files, or enter supported details manually. Save it as an eSIM record, organize it with accounts and show the regenerated QR when needed. Saving that QR to Photos is an explicit export outside encrypted storage. JM does not install or reactivate a mobile plan.</p>
+          <h3>Secure Wi-Fi Access Management</h3>
+          <p>Scan or enter a personal WPA/WPA2, WPA3, WEP, open or hidden-network record. The app preserves compatible encoded details and can regenerate a local QR for another device to scan. It does not configure the router or connect the receiving device automatically.</p>
+        </section>
+        <section id="platforms" aria-labelledby="platforms-title">
+          <h2 id="platforms-title">10. Platform differences</h2>
+          <p>Core accounts, organization, Secure Notebook, Secure Lens, eSIM and Wi-Fi records, encrypted backup formats and selective restoration are designed for portable use across iOS and Android. Operating-system file pickers, permission prompts, biometric wording and screen-protection behavior can look different.</p>
+          <h3>iPhone and iPad only</h3>
+          <p>Verification-code AutoFill can present supported codes in Apple’s system interface. Website Discovery helps associate account metadata with websites for that flow. These Apple integrations are not available in the Android edition.</p>
+          <h3>Android</h3>
+          <p>Android uses Android Keystore-backed secure storage, Android device authentication, system document pickers and screenshot/recent-app protection. There is currently no Android AutoFill feature. Passkeys and JM Secure Transfer are not current features on either platform.</p>
+        </section>
         <section id="help" aria-labelledby="help-title">
-          <h2 id="help-title">07. Need more help?</h2>
+          <h2 id="help-title">11. Need more help?</h2>
           <p>Visit <a href="/jm-authenticator/support/">JM Authenticator Support</a> or email <a href="mailto:support@jegprofil.info">support@jegprofil.info</a>. Never send secret keys, codes, backup files, backup passwords or QR codes.</p>
           <p>To learn how your data is handled, read the <a href="/jm-authenticator/privacy/">JM Authenticator Privacy Policy</a>.</p>
         </section>
